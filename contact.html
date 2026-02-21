@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacteer Ons - Elite Paardrijden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <main>
+        <section class="page-header">
+            <h1>Contact</h1>
+            <p>Neem contact op met Elite Paardrijden</p>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info">
+                <h2>Contact Informatie</h2>
+                
+                <div class="info-block">
+                    <h3>📍 Location</h3>
+                    <p>Elite Paardrijden Stables<br>
+                    spankerenseweg 15<br>
+                    Leuvenheim NL, 6974BA</p>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=spankerenseweg+15,+Leuvenheim,+6974BA" target="_blank" class="directions-link">Get Directions</a>
+                </div>
+
+                <div class="info-block">
+                    <h3>📞 Phone</h3>
+                    <p>(555) 123-4567</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>✉️ Email</h3>
+                    <p>info@elitehorseriding.com</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>⏰ Hours</h3>
+                    <p>Monday - Friday: 8:00 AM - 6:00 PM<br>
+                    Saturday - Sunday: 9:00 AM - 5:00 PM<br>
+                    Closed Holidays</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Stuur ons een Bericht</h2>
+                <form id="contact-form" action="https://formsubmit.co/vandegraafsteven@gmail.com" method="POST">
+                    <div class="form-group">
+                        <label for="name">Naam</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefoon (Optioneel)</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Onderwerp</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Bericht</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+                    <button type="submit" class="submit-btn">Verzend Bericht</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <h2>Vind Ons</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.8!2d5.90!3d52.05!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5f5a1234567%3A0xabcdef1234567890!2sSpankerenseweg%2015%2C%206974%20BA%20Leuvenheim!5e0!3m2!1snl!2snl!4v1708502400000" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
